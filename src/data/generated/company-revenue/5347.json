@@ -40,5 +40,12 @@
     "yoyGrowthPct": 20.527286974286977,
     "sourceEndpoint": "tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
     "fetchedAt": "2026-12-10T23:19:58.845Z"
+  },
+  {
+    "yearMonth": "11511",
+    "revenue": 5302020,
+    "yoyGrowthPct": 41.19547537051023,
+    "sourceEndpoint": "tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+    "fetchedAt": "2026-12-11T23:50:07.580Z"
   }
 ]

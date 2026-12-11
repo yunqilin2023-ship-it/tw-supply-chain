@@ -40,5 +40,12 @@
     "yoyGrowthPct": 79.04019204347462,
     "sourceEndpoint": "openapi.twse.com.tw/v1/opendata/t187ap05_L",
     "fetchedAt": "2026-12-10T23:19:58.845Z"
+  },
+  {
+    "yearMonth": "11511",
+    "revenue": 147038841,
+    "yoyGrowthPct": 86.96874895215487,
+    "sourceEndpoint": "openapi.twse.com.tw/v1/opendata/t187ap05_L",
+    "fetchedAt": "2026-12-11T23:50:07.580Z"
   }
 ]
